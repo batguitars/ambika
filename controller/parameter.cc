@@ -57,6 +57,8 @@ static const prog_uint16_t units_definitions[UNIT_LAST] PROGMEM = {
   STR_RES_SWING,      // UNIT_GROOVE_TEMPLATE
   STR_RES_____,       // UNIT_MIDI_IN_MASK
   STR_RES_THRU,       // UNIT_MIDI_OUT_MODE
+  0,                  // UNIT_MIDI_CHANNEL
+  STR_RES_REG,        // UNIT_ENCODER_DIRECTION
 };
 
 static const prog_char note_names[] PROGMEM = " CC# DD# E FF# GG# AA# B";
@@ -865,6 +867,13 @@ static const prog_Parameter parameters[kNumParameters] PROGMEM = {
     UNIT_BOOLEAN, 0, 1,
     1, 0, 0xff, 0xff,
     STR_RES_SWAP_COLORS, STR_RES_SWAP_COLORS, STR_RES_SYSTEM },
+
+  // 73
+  { PARAMETER_LEVEL_SYSTEM,
+    PRM_SYSTEM_ENCODER_DIRECTION,
+    UNIT_ENCODER_DIRECTION, 0, 1,
+    1, 0, 0xff, 0xff,
+    STR_RES_ENC, STR_RES_ENC, STR_RES_SYSTEM },
 };
 
 /* static */

@@ -134,7 +134,7 @@ const prog_PageInfo page_registry[] PROGMEM = {
 
   { PAGE_SYSTEM_SETTINGS,
     &ParameterEditor::event_handlers_,
-    { 66, 67, 71, 72, 68, 69, 0xff, 70, },
+    { 66, 67, 71, 72, 68, 69, 73, 70, },
     PAGE_SYSTEM_SETTINGS, 8, 0xf0,
   },
 
@@ -205,6 +205,9 @@ void Ui::Poll() {
   ++cycle_;
   // I
   int8_t increment = encoder_.Read();
+  if (system_settings.data().encoder_direction) {
+    increment = -increment;
+  }
   if (increment != 0) {
     uint8_t control_id = 0;
     if (switches_.low(0)) {

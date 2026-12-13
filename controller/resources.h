@@ -425,39 +425,42 @@ extern const prog_uint8_t wav_res_lfo_waveforms[] PROGMEM;
 #define STR_RES_PROGRAM 338  // PROGRAM
 #define STR_RES__MULTI 339  // MULTI
 #define STR_RES____ 340  // ___
-#define STR_RES_EQUAL 341  // equal
-#define STR_RES_JUST 342  // just
-#define STR_RES_PYTHAGOREAN 343  // pythagorean
-#define STR_RES_1_4_EB 344  // 1/4 eb
-#define STR_RES_1_4_E 345  // 1/4 e
-#define STR_RES_1_4_EA 346  // 1/4 ea
-#define STR_RES_BHAIRAV 347  // bhairav
-#define STR_RES_GUNAKRI 348  // gunakri
-#define STR_RES_MARWA 349  // marwa
-#define STR_RES_SHREE 350  // shree
-#define STR_RES_PURVI 351  // purvi
-#define STR_RES_BILAWAL 352  // bilawal
-#define STR_RES_YAMAN 353  // yaman
-#define STR_RES_KAFI 354  // kafi
-#define STR_RES_BHIMPALASREE 355  // bhimpalasree
-#define STR_RES_DARBARI 356  // darbari
-#define STR_RES_BAGESHREE 357  // bageshree
-#define STR_RES_RAGESHREE 358  // rageshree
-#define STR_RES_KHAMAJ 359  // khamaj
-#define STR_RES_MIMAL 360  // mi'mal
-#define STR_RES_PARAMESHWARI 361  // parameshwari
-#define STR_RES_RANGESHWARI 362  // rangeshwari
-#define STR_RES_GANGESHWARI 363  // gangeshwari
-#define STR_RES_KAMESHWARI 364  // kameshwari
-#define STR_RES_PA__KAFI 365  // pa. kafi
-#define STR_RES_NATBHAIRAV 366  // natbhairav
-#define STR_RES_M_KAUNS 367  // m.kauns
-#define STR_RES_BAIRAGI 368  // bairagi
-#define STR_RES_B_TODI 369  // b.todi
-#define STR_RES_CHANDRADEEP 370  // chandradeep
-#define STR_RES_KAUSHIK_TODI 371  // kaushik todi
-#define STR_RES_JOGESHWARI 372  // jogeshwari
-#define STR_RES_RASIA 373  // rasia
+#define STR_RES_ENC 341  // enc
+#define STR_RES_REG 342  // reg
+#define STR_RES_REV 343  // rev
+#define STR_RES_EQUAL 344  // equal
+#define STR_RES_JUST 345  // just
+#define STR_RES_PYTHAGOREAN 346  // pythagorean
+#define STR_RES_1_4_EB 347  // 1/4 eb
+#define STR_RES_1_4_E 348  // 1/4 e
+#define STR_RES_1_4_EA 349  // 1/4 ea
+#define STR_RES_BHAIRAV 350  // bhairav
+#define STR_RES_GUNAKRI 351  // gunakri
+#define STR_RES_MARWA 352  // marwa
+#define STR_RES_SHREE 353  // shree
+#define STR_RES_PURVI 354  // purvi
+#define STR_RES_BILAWAL 355  // bilawal
+#define STR_RES_YAMAN 356  // yaman
+#define STR_RES_KAFI 357  // kafi
+#define STR_RES_BHIMPALASREE 358  // bhimpalasree
+#define STR_RES_DARBARI 359  // darbari
+#define STR_RES_BAGESHREE 360  // bageshree
+#define STR_RES_RAGESHREE 361  // rageshree
+#define STR_RES_KHAMAJ 362  // khamaj
+#define STR_RES_MIMAL 363  // mi'mal
+#define STR_RES_PARAMESHWARI 364  // parameshwari
+#define STR_RES_RANGESHWARI 365  // rangeshwari
+#define STR_RES_GANGESHWARI 366  // gangeshwari
+#define STR_RES_KAMESHWARI 367  // kameshwari
+#define STR_RES_PA__KAFI 368  // pa. kafi
+#define STR_RES_NATBHAIRAV 369  // natbhairav
+#define STR_RES_M_KAUNS 370  // m.kauns
+#define STR_RES_BAIRAGI 371  // bairagi
+#define STR_RES_B_TODI 372  // b.todi
+#define STR_RES_CHANDRADEEP 373  // chandradeep
+#define STR_RES_KAUSHIK_TODI 374  // kaushik todi
+#define STR_RES_JOGESHWARI 375  // jogeshwari
+#define STR_RES_RASIA 376  // rasia
 #define LUT_RES_LFO_INCREMENTS 0
 #define LUT_RES_LFO_INCREMENTS_SIZE 128
 #define LUT_RES_SCALE_JUST 1

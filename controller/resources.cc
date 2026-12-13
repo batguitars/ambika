@@ -340,6 +340,9 @@ static const prog_char str_res_sequence[] PROGMEM = "SEQUENCE";
 static const prog_char str_res_program[] PROGMEM = "PROGRAM";
 static const prog_char str_res__multi[] PROGMEM = "MULTI";
 static const prog_char str_res____[] PROGMEM = "___";
+static const prog_char str_res_enc[] PROGMEM = "enc";
+static const prog_char str_res_reg[] PROGMEM = "reg";
+static const prog_char str_res_rev[] PROGMEM = "rev";
 static const prog_char str_res_equal[] PROGMEM = "equal";
 static const prog_char str_res_just[] PROGMEM = "just";
 static const prog_char str_res_pythagorean[] PROGMEM = "pythagorean";
@@ -717,6 +720,9 @@ PROGMEM const prog_char* const string_table[] = {
   str_res_program,
   str_res__multi,
   str_res____,
+  str_res_enc,
+  str_res_reg,
+  str_res_rev,
   str_res_equal,
   str_res_just,
   str_res_pythagorean,

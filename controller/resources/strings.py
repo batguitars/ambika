@@ -385,5 +385,8 @@ SEQUENCE
 PROGRAM
 MULTI
 ___
+enc
+reg
+rev
 equal
 """
